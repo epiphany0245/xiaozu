@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>张亚东 - Our Team</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- 视差背景图层 -->
+<div class="parallax-bg">
+    <img src="img/bac 4.png" class="p-layer-4">
+    <img src="img/bac 3.png" class="p-layer-3">
+    <img src="img/bac 2.2.png" class="p-layer-2">
+    <img src="img/bac 1.png" class="p-layer-1">
+</div>
+
+<header>
+    <nav>
+        <a href="home.html" class="brand"><i class="fa-solid fa-leaf"></i> Our Team</a>
+        <button class="menu-toggle" onclick="document.querySelector('header nav ul').classList.toggle('open')"><i class="fa-solid fa-bars"></i></button>
+        <ul>
+            <li><a href="home.html">主页</a></li>
+            <li><a href="member1.html" class="active">成员一</a></li>
+            <li><a href="member2.html">成员二</a></li>
+            <li><a href="member3.html">成员三</a></li>
+            <li><a href="member4.html">成员四</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <!-- 个人头部：横向布局 -->
+    <section style="padding: 60px 5% 40px;">
+        <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 32px;">
+            <!-- 张亚东的头像图片，替换src路径即可更换头像 -->
+                        <div class="avatar avatar-lg"><img src="img/member1.jpg" alt="张亚东"></div>
+            <div>
+                <p class="section-label">Frontend Developer</p>
+                <h1 style="font-size: 2rem; font-weight: 800; color: rgba(255,255,255,0.95); text-shadow: 0 2px 8px rgba(0,0,0,0.5); letter-spacing: 2px;">张亚东</h1>
+                <p style="font-size: 0.95rem; font-weight: 300; color: rgba(255,255,255,0.8); letter-spacing: 1px; margin-top: 6px;">代码即诗，前端造梦者</p>
+                <div style="display: flex; gap: 8px; margin-top: 12px;">
+                    <span class="role-tag">吃饭</span>
+                    <span class="role-tag">睡觉</span>
+                    <span class="role-tag">看小说</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 双栏：左信息 右爱好 -->
+    <section style="padding: 0 5% 40px;">
+        <div style="display: flex; flex-wrap: wrap; gap: 24px;">
+            <!-- 基本信息 -->
+            <article class="glass-card" style="flex: 1 1 300px; padding: 30px;">
+                <p class="section-label">Profile</p>
+                <h2 style="font-size:1.1rem; font-weight:600; color:rgba(255,255,255,0.95); margin-bottom:16px;">基本信息</h2>
+                <hr class="section-divider">
+                <div style="margin-top: 16px;">
+                    <div class="info-row"><span class="info-key"><i class="fa-solid fa-location-dot"></i> 所在地</span><span class="info-val">四川</span></div>
+                    <div class="info-row"><span class="info-key"><i class="fa-solid fa-graduation-cap"></i> 学校</span><span class="info-val">江阳城建职业学院</span></div>
+                    <div class="info-row"><span class="info-key"><i class="fa-solid fa-book"></i> 专业</span><span class="info-val">计算机应用技术</span></div>
+                    <div class="info-row"><span class="info-key"><i class="fa-solid fa-cake-candles"></i> 年龄</span><span class="info-val">19岁</span></div>
+                    <div class="info-row"><span class="info-key"><i class="fa-solid fa-quote-left"></i> 座右铭</span><span class="info-val">我发现在人中下面那个器官放入香辣鸡腿堡会很舒服</span></div>
+                    <div class="info-row"><span class="info-key"><i class="fa-solid fa-envelope"></i> 邮箱</span><span class="info-val">z2608496945@126.com</span></div>
+                </div>
+            </article>
+
+            <!-- 兴趣爱好 -->
+            <article class="glass-card" style="flex: 1 1 300px; padding: 30px;">
+                <p class="section-label">Interests</p>
+                <h2 style="font-size:1.1rem; font-weight:600; color:rgba(255,255,255,0.95); margin-bottom:16px;">兴趣爱好</h2>
+                <hr class="section-divider">
+                <div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px;">
+                    <div class="hobby-item" style="flex: 1 1 100px;"><div class="icon">🎮</div><div class="name">游戏</div></div>
+                    <div class="hobby-item" style="flex: 1 1 100px;"><div class="icon">🎸</div><div class="name">吉他</div></div>
+                    <div class="hobby-item" style="flex: 1 1 100px;"><div class="icon">📷</div><div class="name">摄影</div></div>
+                    <div class="hobby-item" style="flex: 1 1 100px;"><div class="icon">📖</div><div class="name">小说</div></div>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- 关于我 -->
+    <section style="padding: 0 5% 40px;">
+        <article class="glass-card" style="padding: 30px;">
+            <p class="section-label">About</p>
+            <h2 style="font-size:1.1rem; font-weight:600; color:rgba(255,255,255,0.95); margin-bottom:16px;">关于我</h2>
+            <hr class="section-divider">
+            <p style="margin-top:16px; font-size:0.9rem; font-weight:300; line-height:2; color:rgba(255,255,255,0.8);">
+                平时的我，既喜欢在游戏里体验不一样的世界、和朋友并肩作战，也会抱着吉他弹唱，用旋律放松心情。闲暇时我也很爱摄影，喜欢用镜头记录生活里的美好瞬间，同时也是个小说爱好者，常常沉浸在文字构筑的故事里感受不同人生。
+            </p>
+        </article>
+    </section>
+
+    <!-- 技能 -->
+    <section style="padding: 0 5% 50px;">
+        <article class="glass-card" style="padding: 30px;">
+            <p class="section-label">Skills</p>
+            <h2 style="font-size:1.1rem; font-weight:600; color:rgba(255,255,255,0.95); margin-bottom:16px;">技能水平</h2>
+            <hr class="section-divider">
+            <div style="display: flex; flex-wrap: wrap; gap: 20px 40px; margin-top: 16px;">
+                <div style="flex: 1 1 200px;">
+                    <div style="display: flex; justify-content: space-between; margin-bottom: 6px;"><span style="font-size:0.82rem; color:rgba(255,255,255,0.8);">HTML</span><span style="font-size:0.75rem; color:rgba(255,255,255,0.65);">39%</span></div>
+                    <div class="progress-track"><div class="progress-fill" style="width: 39%;"></div></div>
+                </div>
+                <div style="flex: 1 1 200px;">
+                    <div style="display: flex; justify-content: space-between; margin-bottom: 6px;"><span style="font-size:0.82rem; color:rgba(255,255,255,0.8);">CSS</span><span style="font-size:0.75rem; color:rgba(255,255,255,0.65);">20%</span></div>
+                    <div class="progress-track"><div class="progress-fill" style="width: 20%;"></div></div>
+                </div>
+                <div style="flex: 1 1 200px;">
+                    <div style="display: flex; justify-content: space-between; margin-bottom: 6px;"><span style="font-size:0.82rem; color:rgba(255,255,255,0.8);">吉他</span><span style="font-size:0.75rem; color:rgba(255,255,255,0.65);">56%</span></div>
+                    <div class="progress-track"><div class="progress-fill" style="width: 56%;"></div></div>
+                </div>
+                <div style="flex: 1 1 200px;">
+                    <div style="display: flex; justify-content: space-between; margin-bottom: 6px;"><span style="font-size:0.82rem; color:rgba(255,255,255,0.8);">摄影</span><span style="font-size:0.75rem; color:rgba(255,255,255,0.65);">65%</span></div>
+                    <div class="progress-track"><div class="progress-fill" style="width: 65%;"></div></div>
+                </div>
+            </div>
+        </article>
+    </section>
+
+    <!-- 返回 -->
+    <section style="padding: 0 5% 60px; text-align: center;">
+        <a href="home.html" class="btn-nature"><i class="fa-solid fa-arrow-left"></i> 返回主页</a>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 Our Team · All Rights Reserved</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
